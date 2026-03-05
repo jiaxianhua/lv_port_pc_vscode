@@ -25,6 +25,7 @@
 #include <SDL.h>
 
 #include "hal/hal.h"
+#include "ui/demo.h"
 
 /*********************
  *      DEFINES
@@ -69,7 +70,11 @@ int main(int argc, char **argv)
   /* - lv_demo_stress(); */
   /* - lv_example_label_1(); */
   /* - etc. */
-  lv_demo_widgets();
+  // lv_demo_widgets();
+  hello_world_example();
+  // button_example();
+  // styled_button_example();
+  // slider_example();
 
   while(1) {
     /* Periodically call the lv_task handler.
@@ -94,4 +99,3 @@ int main(int argc, char **argv)
 /**********************
  *   STATIC FUNCTIONS
  **********************/
-
